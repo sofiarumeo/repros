@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>M8 Performance</title>
+<meta name="description" content="Reprogramación vehicular en Mendoza, Stage 1, pops y bangs, ECU remap, optimización y diagnostico.">
+<meta name="keywords" content="reprogramación vehicular, stage 1, chiptuning, mendoza, tuning en Mendoza, custom tune, chip tuning, ECU remap">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="MB Performance">
+<meta property="og:description" content="Performance y reprogramación vehicular en Mendoza.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">
+    <img src="m8-logo.jpeg" width="1024" height="248" fetchpriority="high" alt="M8 Performance" class="logo-img">
+  </div>
+  <button class="nav-toggle" aria-label="Abrir menu" id="navToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#stages">Stages</a></li>
+    <li><a href="#how">Proceso</a></li>
+    <li><a href="#services">Servicios</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-line"></div>
+  <div class="hero-line"></div>
+  <div class="hero-line"></div>
+
+  <h1 class="hero-title">
+    LIBERA EL<br>
+    <span class="accent">POTENCIAL</span><br>
+    <span class="outline">REAL</span>
+  </h1>
+  <p class="hero-sub">Más potencia, mejor respuesta y mayor eficiencia.</p>
+  <div class="hero-actions">
+    <a href="#stages" class="btn-primary">Ver Stages</a>
+    <a href="#how" class="btn-ghost">Cómo funciona</a>
+  </div>
+
+  <!-- Redes del hero -->
+  <div class="hero-socials">
+    <span class="hero-socials-label">Seguinos</span>
+    <a class="hs-btn hs-ig" href="https://instagram.com/m8_performance" target="_blank" title="Instagram">
+      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+    </a>
+    <a class="hs-btn hs-tt" href="https://tiktok.com/@m8.performance" target="_blank" title="TikTok">
+      <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.78a4.85 4.85 0 01-1.01-.09z"/></svg>
+    </a>
+    <a class="hs-btn hs-wa" href="https://wa.me/2616348390" target="_blank" title="WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <div class="hs-line"></div>
+  </div>
+</section>
+
+<!-- STAGES -->
+<section class="stages-section" id="stages">
+  <div class="stages-intro">
+    <div>
+      <div class="section-label reveal">Nuestros paquetes</div>
+      <h2 class="section-title reveal reveal-delay-1">ELEGI<br>TU STAGE</h2>
+    </div>
+    <p class="stages-intro-text reveal reveal-delay-2">Cada Stage representa un nivel de optimización diferente. Desde mejoras suaves, hasta reprogramaciones completas para máximo rendimiento.</p>
+  </div>
+  <div class="stages-grid">
+    <div class="stage-card reveal" data-num="1">
+      <span class="stage-badge">Stage 1</span>
+      <div class="stage-name">Software Only</div>
+      <p class="stage-desc">Reprogramación pura de la ECU sin modificaciones físicas. El punto de entrada ideal: más torque, mejor respuesta y mayor eficiencia de combustible.</p>
+      <ul class="stage-features">
+        <li>Optimización del mapa de combustible</li>
+        <li>Ajuste del timing de encendido</li>
+        <li>Mejora del torque en baja-media</li>
+        <li>Compatible con nafta/gasoil de estación</li>
+        <li>Sin modificaciones físicas</li>
+      </ul>
+    </div>
+    <div class="stage-card featured reveal reveal-delay-1" data-num="2">
+      <span class="stage-badge">Stage 2 ★ Popular</span>
+      <div class="stage-name">Intake + Exhaust</div>
+      <p class="stage-desc">Reprogramación combinada con modificaciones físicas de admisión y escape. Mayor flujo de aire = más potencia real.</p>
+      <ul class="stage-features">
+        <li>Todo lo del Stage 1</li>
+        <li>Filtro de alto flujo (admisión)</li>
+        <li>Escape cat-back o downpipe</li>
+        <li>Mapa adaptado a las modificaciones</li>
+      </ul>
+    </div>
+    <div class="stage-card reveal reveal-delay-2" data-num="3">
+      <span class="stage-badge">Stage 3</span>
+      <div class="stage-name">Full Hardware</div>
+      <p class="stage-desc">Para quienes buscan el máximo rendimiento. Turbo upgrade, inyectores de mayor flujo y calibración en banco dinamométrico.</p>
+      <ul class="stage-features">
+        <li>Todo lo del Stage 2</li>
+        <li>Upgrade de turbo / supercharger</li>
+        <li>Inyectores de alta capacidad</li>
+        <li>Intercooler mejorado</li>
+        <li>Calibración en banco dinamométrico</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EFECTO -->
+<div class="fulltune-section" id="full-tune">
+  <div class="fulltune-visual">
+    <div class="fulltune-circle">
+      <div class="fulltune-inner">
+        <div class="big">ECU</div>
+        <div class="small">FULL REMAP</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CÓMO TRABAJAMOS -->
+<section class="how-section" id="how">
+  <div class="section-label reveal">Proceso</div>
+  <h2 class="section-title reveal reveal-delay-1">CÓMO<br>TRABAJAMOS</h2>
+  <div class="how-steps">
+    <div class="how-step reveal">
+      <div class="step-num">01</div>
+      <div class="step-title">Diagnóstico</div>
+      <p class="step-desc">Escaneamos el vehículo en busca de fallas previas antes de comenzar.</p>
+    </div>
+    <div class="how-step reveal reveal-delay-1">
+      <div class="step-num">02</div>
+      <div class="step-title">Lectura de ECU</div>
+      <p class="step-desc">Extraemos el mapa original del fabricante como base de la reprogramación.</p>
+    </div>
+    <div class="how-step reveal reveal-delay-2">
+      <div class="step-num">03</div>
+      <div class="step-title">Reprogramación</div>
+      <p class="step-desc">Modificamos combustible, encendido, boost y más, con software profesional.</p>
+    </div>
+    <div class="how-step reveal reveal-delay-3">
+      <div class="step-num">04</div>
+      <div class="step-title">Verificación</div>
+      <p class="step-desc">Probamos el resultado final en ruta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="services-section" id="services">
+  <div class="section-label reveal">Servicios</div>
+  <h2 class="section-title reveal reveal-delay-1">QUÉ<br>HACEMOS</h2>
+  <div class="services-grid">
+    <div class="service-item reveal"><div class="service-icon">⚡</div><div><div class="service-name">Chip Tuning / ECU Remap</div><p class="service-desc">Optimización completa de los parámetros de la centralita. Compatible con la mayoría de marcas.</p></div></div>
+    <div class="service-item reveal reveal-delay-1"><div class="service-icon">🔧</div><div><div class="service-name">DPF / EGR Off</div><p class="service-desc">Eliminación a nivel software del filtro de partículas y válvula EGR en motores diésel.</p></div></div>
+    <div class="service-item reveal reveal-delay-2"><div class="service-icon">📊</div><div><div class="service-name">Diagnóstico Avanzado</div><p class="service-desc">Lectura y borrado de códigos de falla con equipos profesionales OBD2.</p></div></div>
+    <div class="service-item reveal reveal-delay-3"><div class="service-icon">🏁</div><div><div class="service-name">Launch Control & Pops</div><p class="service-desc">Activación de funciones ocultas: launch control, pops & bangs, limitador y más.</p></div></div>
+    <div class="service-item reveal"><div class="service-icon">💉</div><div><div class="service-name">Tune Combustible Alternativo</div><p class="service-desc">Calibración para nafta premium, E85 o alcohol.</p></div></div>
+    <div class="service-item reveal reveal-delay-1"><div class="service-icon">🛡️</div><div><div class="service-name">Reversión y Backup</div><p class="service-desc">Siempre guardamos el mapa original. Restauración a fábrica disponible.</p></div></div>
+  </div>
+</section>
+
+<!-- TURBO BANNER -->
+<div class="turbo-banner">
+  <div class="turbo-track">
+    <span class="t-word r">TURBO</span><span class="t-sep">//</span><span class="t-word">STAGE 1</span><span class="t-sep">//</span><span class="t-word r">BOOST</span><span class="t-sep">//</span><span class="t-word">STAGE 2</span><span class="t-sep">//</span><span class="t-word r">ECU REMAP</span><span class="t-sep">//</span><span class="t-word">STAGE 3</span><span class="t-sep">//</span><span class="t-word r">PRO TUNING</span><span class="t-sep">//</span><span class="t-word">FULL POWER</span><span class="t-sep">//</span>
+    <span class="t-word r">TURBO</span><span class="t-sep">//</span><span class="t-word">STAGE 1</span><span class="t-sep">//</span><span class="t-word r">BOOST</span><span class="t-sep">//</span><span class="t-word">STAGE 2</span><span class="t-sep">//</span><span class="t-word r">ECU REMAP</span><span class="t-sep">//</span><span class="t-word">STAGE 3</span><span class="t-sep">//</span><span class="t-word r">PRO TUNING</span><span class="t-sep">//</span><span class="t-word">FULL POWER</span><span class="t-sep">//</span>
+  </div>
+  <div class="turbo-track-rev">
+    <span class="t-word">POTENCIA</span><span class="t-sep">★</span><span class="t-word r">RENDIMIENTO</span><span class="t-sep">★</span><span class="t-word">VELOCIDAD</span><span class="t-sep">★</span><span class="t-word r">M8 PERFORMANCE</span><span class="t-sep">★</span><span class="t-word">TORQUE</span><span class="t-sep">★</span><span class="t-word r">POPS &amp; BANGS</span><span class="t-sep">★</span><span class="t-word">LAUNCH CONTROL</span><span class="t-sep">★</span><span class="t-word r">GLOW UP GARAGE</span><span class="t-sep">★</span>
+    <span class="t-word">POTENCIA</span><span class="t-sep">★</span><span class="t-word r">RENDIMIENTO</span><span class="t-sep">★</span><span class="t-word">VELOCIDAD</span><span class="t-sep">★</span><span class="t-word r">M8 PERFORMANCE</span><span class="t-sep">★</span><span class="t-word">TORQUE</span><span class="t-sep">★</span><span class="t-word r">POPS &amp; BANGS</span><span class="t-sep">★</span><span class="t-word">LAUNCH CONTROL</span><span class="t-sep">★</span><span class="t-word r">GLOW UP GARAGE</span><span class="t-sep">★</span>
+  </div>
+</div>
+
+
+ <div class="contact-location">
+
+  <!-- CONTACTO -->
+  <section class="form-section" id="contacto">
+    <div class="form-inner">
+
+      <!-- Columna izquierda -->
+      <div class="form-left reveal">
+        <div class="section-label">Contacto</div>
+        <h2 class="section-title">COTIZÁ<br>TU TUNE</h2>
+        <div class="form-perks">
+          <div class="form-perk">Respuesta en menos de 24 horas</div>
+          <div class="form-perk">Presupuesto sin compromiso</div>
+          <div class="form-perk">Asesoramiento personalizado</div>
+        </div>
+        <a href="https://wa.me/2616348390" target="_blank" class="btn-whatsapp" style="margin-top:20px; display:inline-block;">WhatsApp</a>
+      </div>
+
+      <!-- Columna derecha: carrusel -->
+      <div class="contact-gallery reveal">
+        <div class="contact-gallery-label">// Trabajos realizados</div>
+  
+
+  <div class="coverflow-wrap">
+    <div class="coverflow-track" id="cfTrack">
+      <div class="cf-slide" data-model="Toyota Hilux 3.0" data-work="Stage 2 · EGR OFF · Hardcut">
+        <img src="img/repro-1.webp" width="1200" height="1200" fetchpriority="high" decoding="async" alt="Toyota Hilux SR">
+      </div>
+      <div class="cf-slide" data-model="Toyota Hilux 3.0" data-work="Stage 2 · EGR OFF · Hardcut">
+        <img src="img/repro-2.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="Toyota Hilux SRV" >
+      </div>
+      <div class="cf-slide" data-model="Volkswagen Amarok V6" data-work="Stage 2 · Motor y Caja · DPF OFF · EGR OFF · Launch Control · Hardcut">
+        <img src="img/repro-3.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="Amarok V6">
+      </div>
+      <div class="cf-slide" data-model="Toyota Hilux 2.8 SRX" data-work="Stage 2 · EGR OFF · Hardcut · Escape completo Inox">
+        <img src="img/repro-4.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Hilux SRX">
+      </div>
+      <div class="cf-slide" data-model="Ranger 2.2" data-work="Stage 1 · EGR OFF · DOWNPIPE">
+        <img src="img/repro-5.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="Ranger">
+      </div>
+      <div class="cf-slide" data-model="Transit 2.2" data-work="DPF OFF · EGR OFF">
+        <img src="img/repro-6.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="Transit">
+      </div>
+    </div>
+  </div>
+
+  <div class="cf-info">
+    <div class="cf-model" id="cfModel"></div>
+    <div class="cf-work" id="cfWork"></div>
+  </div>
+
+  <div class="cf-controls">
+    <button class="cf-arrow" id="cfPrev" aria-label="Anterior">&#8592;</button>
+    <div class="cf-progressbar">
+      <div class="cf-progressbar-fill" id="cfFill"></div>
+    </div>
+    <button class="cf-arrow" id="cfNext" aria-label="Siguiente">&#8594;</button>
+    <div class="cf-counter" id="cfCounter"></div>
+  </div>
+</div>
+
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section class="map-section" id="ubicacion">
+    <div class="section-label reveal">Dónde estamos</div>
+    <h2 class="section-title reveal reveal-delay-1">ENCONTRANOS EN<br><span style="color:var(--red)">GLOW UP GARAGE</span></h2>
+    <div class="map-wrap">
+      <div class="map-info reveal">
+        <div class="map-info-item">
+          <div class="map-info-icon">📍</div>
+          <div class="map-info-label">Dirección</div>
+          <div class="map-info-val"><br>Rodeo De La Cruz, Guaymallen</div>
+        </div>
+        <div class="map-info-item">
+          <div class="map-info-icon">🕐</div>
+          <div class="map-info-label">Horarios</div>
+          <div class="map-info-val">Lunes – Viernes: 10:00 a 20:00<br></div>
+        </div>
+        <div class="map-info-item">
+          <a href="https://maps.app.goo.gl/1tLVUs32fWeeb8Mu6" target="_blank" class="btn-primary" style="margin-top:8px;text-align:center;">Como llegar →</a>
+        </div>
+        <div class="map-frame reveal reveal-delay-1">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.626560267012!2d-68.7360786251156!3d-32.90804046993842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x967e0d0021c13759%3A0xe7fedf39e4cfaedf!2sGlow%20Up%20Garage!5e0!3m2!1ses-419!2sar!4v1779416217056!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- CTA -->
+<div class="cta-section">
+  <h2 class="cta-title reveal">¿LISTO PARA<br>LIBERAR TU AUTO?</h2>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><img src="m8-logo.jpeg" alt="M8 Performance" class="logo-img"></div>
+  <div class="footer-copy">© 2026 M8 Performance. Todos los derechos reservados.</div>
+  <div class="footer-links">
+    <a href="https://instagram.com/m8_performance" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      Instagram
+    </a>
+    <a href="https://tiktok.com/@m8.performance" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.78a4.85 4.85 0 01-1.01-.09z"/></svg>
+      TikTok
+    </a>
+    <a href="https://wa.me/2616348390" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  
+  navToggle.addEventListener('click', () => {
+    navToggle.classList.toggle('active');
+    navLinks.classList.toggle('active');
+  });
+  
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navToggle.classList.remove('active');
+      navLinks.classList.remove('active');
+    });
+  });
+
+  (function () {
+  const track = document.getElementById('cfTrack');
+  const slides = Array.from(track.querySelectorAll('.cf-slide'));
+  const modelEl = document.getElementById('cfModel');
+  const workEl = document.getElementById('cfWork');
+  const fill = document.getElementById('cfFill');
+  const counter = document.getElementById('cfCounter');
+  const prevBtn = document.getElementById('cfPrev');
+  const nextBtn = document.getElementById('cfNext');
+
+  if (!slides.length) return;
+
+  const total = slides.length;
+  let current = 0;
+  let timer;
+  const DURATION = 4000;
+
+  function pad(n) { return String(n).padStart(2, '0'); }
+
+  function render() {
+    slides.forEach((slide, i) => {
+      const offset = i - current;
+      let tx = 0, scale = 1, opacity = 1, blur = 0, zIndex = 1;
+
+      if (offset === 0) {
+        tx = 0; scale = 1; opacity = 1; blur = 0; zIndex = 10;
+      } else if (offset === -1 || offset === total - 1) {
+        tx = -68; scale = 0.82; opacity = 0.5; blur = 2; zIndex = 5;
+      } else if (offset === 1 || offset === -(total - 1)) {
+        tx = 68; scale = 0.82; opacity = 0.5; blur = 2; zIndex = 5;
+      } else {
+        tx = offset > 0 ? 110 : -110;
+        scale = 0.65; opacity = 0; blur = 4; zIndex = 1;
+      }
+
+      slide.style.transform = `translateX(${tx}%) scale(${scale})`;
+      slide.style.opacity = opacity;
+      slide.style.filter = blur > 0 ? `blur(${blur}px) brightness(0.5)` : 'none';
+      slide.style.zIndex = zIndex;
+    });
+
+    const activeSlide = slides[current];
+    modelEl.textContent = activeSlide.dataset.model || '';
+    workEl.textContent = activeSlide.dataset.work || '';
+    fill.style.width = ((current + 1) / total * 100) + '%';
+    counter.textContent = `${pad(current + 1)} / ${pad(total)}`;
+  }
+
+  function go(index) {
+    current = (index + total) % total;
+    render();
+    clearTimeout(timer);
+    timer = setTimeout(() => go(current + 1), DURATION);
+  }
+
+  // Click en slides laterales para navegar
+  slides.forEach((slide, i) => {
+    slide.addEventListener('click', () => {
+      if (i !== current) go(i);
+    });
+  });
+
+  prevBtn.addEventListener('click', () => go(current - 1));
+  nextBtn.addEventListener('click', () => go(current + 1));
+
+  track.addEventListener('mouseenter', () => clearTimeout(timer));
+  track.addEventListener('mouseleave', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => go(current + 1), DURATION);
+  });
+
+  go(0);
+})();
+
+</script>
+</body>
+</html>
